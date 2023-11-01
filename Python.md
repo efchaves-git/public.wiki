@@ -1,0 +1,1 @@
+In this section we will discuss different functionalities of python for data analysis
